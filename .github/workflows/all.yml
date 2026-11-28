@@ -9,9 +9,9 @@ name: faustlive
 # (.github/llvm, fetched by .github/actions/fetch-llvm) and cached per platform.
 
 env:
-  FAUSTLIVE_VERSION: 2.5.21
+  FAUSTLIVE_VERSION: 2.5.22
   # Faust commit (or branch, tag) libfaust is built from, when not given to workflow_dispatch
-  FAUST_REF: 5ff8333d4371137b8bac58842280d46176159709
+  FAUST_REF: ba7873735a7168ae2a7492f3a75312c6cbccd917
   QT_VERSION: 6.8.3
   MACOSX_DEPLOYMENT_TARGET: "12.0"
   # Raise to rebuild the cached dependencies (libfaust, libsndfile, libmicrohttpd)
